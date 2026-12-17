@@ -42,11 +42,17 @@ Project Structure
 
 Inventory-Control-System/
 │
+
 ├── InventoryControlSystem.java
+
 ├── inventory_products.txt
+
 ├── inventory_transactions.txt
+
 ├── README.md
+
 └── output/
+
     └── screenshots.pdf
 
 Note: The two text files are generated automatically when the application saves data.
